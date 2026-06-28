@@ -1,0 +1,31 @@
+# Build artefacts
+target/
+out/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Ket qua thuc nghiem (do nguoi dung sinh ra khi chay)
+results/*
+!results/.gitkeep
+
+# File cau hinh tam
+configs/__tmp_*
+*.tmp
